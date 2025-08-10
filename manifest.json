@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Comments Fetcher",
+  "version": "1.0",
+  "description": "Fetches the first 200 comments from a YouTube video and displays them in a popup.",
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["content.js"]
+    }
+  ]
+} 
